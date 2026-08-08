@@ -9,8 +9,7 @@ An interactive Power BI dashboard analyzing e-commerce sales performance across 
 
 ## 🖼️ Dashboard Preview
 
-> _Add a screenshot here — export your Power BI page as an image (File → Export → Export to image, or a snip) and drop it in this repo as `dashboard-preview.png`, then replace this line with:_
-> `![Dashboard Preview](dashboard-preview.png)`
+![Dashboard Preview](dashboard-preview.png)
 
 ---
 
